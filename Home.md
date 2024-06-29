@@ -29,7 +29,10 @@ Ensure you have R installed on your system. Additionally, familiarity with ETL p
 ```bash
 git clone https://github.com/yourusername/FOrecasting-Retail-sales.git
 
-**Usage**
+
+
+
+**###**Usage****
 ETL Process: Execute ETL_script.R to extract, transform, and load retail sales data.
 Feature Engineering: Use feature_engineering.R to enhance features for forecasting.
 Time-Series Forecasting: Apply ARIMA_model.R to predict future sales based on historical data.
